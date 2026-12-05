@@ -4,9 +4,9 @@ A brief study using a Japanese voicebank to synthesize **반짝반짝 작은 별
 
 ## Audio comparison
 
-The first half is the initial synthesis; the second half is the refined synthesis.
+The video compares the initial synthesis (first half) with the refined synthesis (second half).
 
-<video src="small-star-comparison.webm" controls width="100%"></video>
+[View the comparison with the video player](https://dlwotjdlwotj.github.io/korean-pronunciation-evaluation/)
 
 ## Adjustments
 
