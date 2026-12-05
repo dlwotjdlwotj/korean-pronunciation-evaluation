@@ -1,17 +1,17 @@
 # Korean Pronunciation Evaluation and Refinement
 
-A brief study using a Japanese voicebank to synthesize the Korean phrase 반짝반짝 작은 별 (Twinkle, Twinkle, Little Star).
+A brief study using a Japanese voicebank to synthesize **반짝반짝 작은 별** (*Twinkle, Twinkle, Little Star*).
 
 ## Audio comparison
 
-The video plays the initial synthesis in the first half and the refined synthesis in the second half.
+The first half is the initial synthesis; the second half is the refined synthesis.
 
-[Watch the comparison video](./small-star-comparison.webm) | [Download the WAV](./small-star-comparison.wav)
+<video src="small-star-comparison.webm" controls width="100%"></video>
 
 ## Adjustments
 
-- Shortened vowel durations in closed syllables before final consonants.
-- Increased final consonant amplitude to make syllable boundaries clearer.
+- Shortened vowels in closed syllables before final consonants.
+- Increased syllable-final consonant amplitude to clarify syllable boundaries.
 
 ## Reference
 
